@@ -11,6 +11,7 @@ The Book class has a method that can prompt the user to enter a series of attrib
 | Write Chapter 1  |  None |  See Brief | as expected |  ok |
 | Write Chapter 2  |  None |  See Brief | as expected |  ok |
 | Set Gender  | Female  | Female pronouns  | as expected  |  ok |
+| Get Attributes  | Hit, Head  | Added to story  | as expected  |  ok |
 
 
 
