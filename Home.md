@@ -3,8 +3,8 @@
 This project contains a number of simple example of C# coding as part
 of the Module CO453
 ## Unit 4 Console Applications
-  * 4.1 Distance Converter
-  * 4.2 Book
+  * Task 4.1 Distance Converter
+  * Tasks 4.2 & 4.3 Horror Story
 ## Unit 5 Console Applications
-  * 5.1 Tournament Scoring
-  * 5.2 MP3 Chart Voting
+  * Task 5.1 Tournament Scoring
+  * Task 5.2 MP3 Chart Voting
