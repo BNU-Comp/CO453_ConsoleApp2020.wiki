@@ -12,4 +12,4 @@ of the Module CO453
 
 ## Unit 5 Console Applications
   * 5.1 Tournament Scoring
-  * 5.2 MP3 Chart Voding
+  * 5.2 MP3 Chart Voting
