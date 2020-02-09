@@ -6,6 +6,12 @@ The Book class has a method that can prompt the user to enter a series of attrib
 ## Software Implementation
 ![Horror Story1](https://user-images.githubusercontent.com/11460300/74106341-f6a0da80-4b5d-11ea-9fc6-7ee247eef201.jpg)
 ## Software Testing
+| Test  | Data  | Expected  | Actual  |  Comment |
+|---|:-:|:-:|:-:|---|
+| Write Chapter 1  |  None |  See Brief | as expected |  ok |
+| Write Chapter 2  |  None |  See Brief | as expected |  ok |
+| Set Gender  | Female  | Female pronouns  | mostly correct  |  (not quite right gender wise |
+
 
 
 
