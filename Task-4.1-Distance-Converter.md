@@ -14,3 +14,5 @@ The program should ask the user whether they wish to convert miles to feet, or f
 | To Miles  | 5280  | 1.0  |  1 | no decimals displayed  |
 | To Miles  | 52800  | 10.0  |  10 | no decimals displayed  |
 | Errors  | 1 mile  | error msg  |  exception | no error handling code  |
+# Success Evaluation
+The program can convert miles to feet and vice versa, but it sometimes displays too many decimal places.  It will also crash if the user enters anything other than digits.
